@@ -1,0 +1,8 @@
+{
+  "appId": "com.rishka.raspisanie9a",
+  "appName": "Расписание 9-А",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
